@@ -88,9 +88,10 @@ async function puliMemoria(){
 function mescola(l){l=l.slice();for(let i=l.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[l[i],l[j]]=[l[j],l[i]]}return l}
 let lista,mazzoP=[],mazzoR=[],mazzoS=[],contaP=0,contaT=0;
 // Feature della serata (Max 13/11): finché non scade "stasera.fino", una diapositiva ogni 5 è una foto di stasera.
+// Max 04/12: se c è UNA sola feature in onda, compare a ogni 2 diapositive (una sì e una no); con più feature resta 1 ogni 5.
 function prossimo(){
   const st=lista.stasera;
-  if(st&&st.foto&&st.foto.length&&Date.now()<Date.parse(st.fino)){ contaT++; if(contaT>=OGNI){ contaT=0; if(!mazzoS.length) mazzoS=mescola(st.foto); return mazzoS.pop(); } }
+  if(st&&st.foto&&st.foto.length&&Date.now()<Date.parse(st.fino)){ contaT++; if(contaT>=(st.foto.length===1?2:OGNI)){ contaT=0; if(!mazzoS.length) mazzoS=mescola(st.foto); return mazzoS.pop(); } }
   if(contaP>=OGNI&&lista.ruota.length){ contaP=0; if(!mazzoR.length) mazzoR=mescola(lista.ruota); return mazzoR.pop(); }
   contaP++; if(!mazzoP.length) mazzoP=mescola(lista.piatti); return mazzoP.pop();
 }
