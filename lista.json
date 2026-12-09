@@ -1,5 +1,5 @@
 {
- "versione": 37,
+ "versione": 38,
  "piatti": [
   "foto/c_3b8efc3edc.jpg",
   "foto/c_ed75e3e905.jpg",
@@ -398,7 +398,8 @@
   "fino": "2026-12-10T05:00:00Z",
   "foto": [
    "foto/f_9018217f88.jpg",
-   "foto/f_d6c50c1e0c.jpg"
+   "foto/f_d6c50c1e0c.jpg",
+   "foto/f_d99a6eaa57.jpg"
   ],
   "voci": [
    {
@@ -409,6 +410,11 @@
    {
     "nome": "Ravioli di zucca",
     "foto": "foto/f_d6c50c1e0c.jpg",
+    "fino": "2026-12-10T05:00:00Z"
+   },
+   {
+    "nome": "Risotto al Merlot con Short Rib",
+    "foto": "foto/f_d99a6eaa57.jpg",
     "fino": "2026-12-10T05:00:00Z"
    }
   ]
