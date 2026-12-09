@@ -1,5 +1,5 @@
 {
- "versione": 34,
+ "versione": 35,
  "piatti": [
   "foto/c_3b8efc3edc.jpg",
   "foto/c_ed75e3e905.jpg",
@@ -417,5 +417,6 @@
   "foto": "foto/logo_8ed276a70c.jpg",
   "ogni": 3,
   "fino": "2026-12-27T05:59:00Z"
- }
+ },
+ "fissa": "foto/logo_bbebfa2393.jpg"
 }

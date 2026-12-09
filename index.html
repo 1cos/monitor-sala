@@ -90,6 +90,7 @@ let lista,mazzoP=[],mazzoR=[],mazzoS=[],contaP=0,contaT=0,contaL=0;
 // Feature della serata (Max 13/11): finché non scade "stasera.fino", una diapositiva ogni 5 è una foto di stasera.
 // Max 04/12 sera: feature a diapositive alterne (una normale, una feature), nell'ordine esatto di stasera.foto, a rotazione.
 function prossimo(){
+  if(lista.fissa) return lista.fissa;   // immagine ferma sullo schermo finché c'è "fissa" in lista.json (Max 09/12)
   // Logo di Natale (Max 09/12): una diapositiva ogni "logo.ogni", fino a "logo.fino".
   const lg=lista.logo;
   if(lg&&lg.foto&&Date.now()<Date.parse(lg.fino)){ if(++contaL>=lg.ogni){ contaL=0; return lg.foto; } }
@@ -117,7 +118,7 @@ function avanti(){
     return;
   }
   const img=new Image();
-  img.onload=()=>{ img.style.setProperty("--durata",(SEC+1.5)+"s"); img.classList.add("zoom"); mostra(); setTimeout(avanti,SEC*1000); };
+  img.onload=()=>{ img.style.setProperty("--durata",(SEC+1.5)+"s"); if(lista.fissa){ mostra(); return; } img.classList.add("zoom"); mostra(); setTimeout(avanti,SEC*1000); };
   img.onerror=()=>setTimeout(avanti,2000);   // foto non raggiungibile: si passa alla prossima
   img.src=nome; s.appendChild(img);
 }
@@ -127,7 +128,7 @@ document.addEventListener("keydown",e=>{ if(["i","Enter"," "].includes(e.key)) i
   scriviInfo();
   lista=await (await fetch("lista.json",{cache:"no-cache"})).json();
   if(VIDEO&&lista.video) lista.ruota=[...lista.ruota,...lista.video];
-  const tutte=[...new Set([...lista.piatti,...lista.ruota,...((lista.stasera&&lista.stasera.foto)||[]),...((lista.logo&&[lista.logo.foto])||[])])]; stato.totale=tutte.length; stato.nomi=new Set(tutte);
+  const tutte=[...new Set([...lista.piatti,...lista.ruota,...((lista.stasera&&lista.stasera.foto)||[]),...((lista.logo&&[lista.logo.foto])||[]),...(lista.fissa?[lista.fissa]:[])])]; stato.totale=tutte.length; stato.nomi=new Set(tutte);
   avanti();
   await entro(memoria(),10000); await contaSalvate();
   if(navigator.serviceWorker) await entro(navigator.serviceWorker.ready,10000);
