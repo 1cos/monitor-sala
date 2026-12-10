@@ -1,5 +1,5 @@
 {
- "versione": 39,
+ "versione": 40,
  "piatti": [
   "foto/c_3b8efc3edc.jpg",
   "foto/c_ed75e3e905.jpg",
@@ -399,7 +399,7 @@
   "foto": [
    "foto/f_9018217f88.jpg",
    "foto/f_d6c50c1e0c.jpg",
-   "foto/f_d99a6eaa57.jpg"
+   "foto/f_44b3ab6900.jpg"
   ],
   "voci": [
    {
@@ -414,7 +414,7 @@
    },
    {
     "nome": "Risotto al Merlot con Short Rib",
-    "foto": "foto/f_d99a6eaa57.jpg",
+    "foto": "foto/f_44b3ab6900.jpg",
     "fino": "2026-12-10T05:00:00Z"
    }
   ]
