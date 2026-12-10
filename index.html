@@ -86,11 +86,14 @@ async function puliMemoria(){
 }
 
 function mescola(l){l=l.slice();for(let i=l.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[l[i],l[j]]=[l[j],l[i]]}return l}
-let lista,mazzoP=[],mazzoR=[],mazzoS=[],contaP=0,contaT=0,contaL=0;
+let lista,mazzoP=[],mazzoR=[],mazzoS=[],contaP=0,contaT=0,contaL=0,contaF=0;
 // Feature della serata (Max 13/11): finché non scade "stasera.fino", una diapositiva ogni 5 è una foto di stasera.
 // Max 04/12 sera: feature a diapositive alterne (una normale, una feature), nell'ordine esatto di stasera.foto, a rotazione.
 function prossimo(){
   if(lista.fissa) return lista.fissa;   // immagine ferma sullo schermo finché c'è "fissa" in lista.json (Max 09/12)
+  // Festa del giorno (compleanno): una diapositiva ogni "festa.ogni", fino a "festa.fino".
+  const fe=lista.festa;
+  if(fe&&fe.foto&&Date.now()<Date.parse(fe.fino)){ if(++contaF>=fe.ogni){ contaF=0; return fe.foto; } }
   // Logo di Natale (Max 09/12): una diapositiva ogni "logo.ogni", fino a "logo.fino".
   const lg=lista.logo;
   if(lg&&lg.foto&&Date.now()<Date.parse(lg.fino)){ if(++contaL>=lg.ogni){ contaL=0; return lg.foto; } }
@@ -128,7 +131,7 @@ document.addEventListener("keydown",e=>{ if(["i","Enter"," "].includes(e.key)) i
   scriviInfo();
   lista=await (await fetch("lista.json",{cache:"no-cache"})).json();
   if(VIDEO&&lista.video) lista.ruota=[...lista.ruota,...lista.video];
-  const tutte=[...new Set([...lista.piatti,...lista.ruota,...((lista.stasera&&lista.stasera.foto)||[]),...((lista.logo&&[lista.logo.foto])||[]),...(lista.fissa?[lista.fissa]:[])])]; stato.totale=tutte.length; stato.nomi=new Set(tutte);
+  const tutte=[...new Set([...lista.piatti,...lista.ruota,...((lista.stasera&&lista.stasera.foto)||[]),...((lista.logo&&[lista.logo.foto])||[]),...((lista.festa&&[lista.festa.foto])||[]),...(lista.fissa?[lista.fissa]:[])])]; stato.totale=tutte.length; stato.nomi=new Set(tutte);
   avanti();
   await entro(memoria(),10000); await contaSalvate();
   if(navigator.serviceWorker) await entro(navigator.serviceWorker.ready,10000);

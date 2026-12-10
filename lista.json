@@ -1,5 +1,5 @@
 {
- "versione": 38,
+ "versione": 39,
  "piatti": [
   "foto/c_3b8efc3edc.jpg",
   "foto/c_ed75e3e905.jpg",
@@ -423,5 +423,10 @@
   "foto": "foto/logo_c0e2af418b.jpg",
   "ogni": 3,
   "fino": "2026-12-27T05:59:00Z"
+ },
+ "festa": {
+  "foto": "foto/festa_449cd2a736.jpg",
+  "ogni": 4,
+  "fino": "2026-12-10T05:00:00Z"
  }
 }
