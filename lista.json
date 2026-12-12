@@ -1,5 +1,5 @@
 {
- "versione": 41,
+ "versione": 42,
  "piatti": [
   "foto/c_3b8efc3edc.jpg",
   "foto/c_ed75e3e905.jpg",
@@ -395,27 +395,27 @@
   "video/v_5b27896dd5.mp4"
  ],
  "stasera": {
-  "fino": "2026-12-10T05:00:00Z",
+  "fino": "2026-12-13T06:00:00Z",
   "foto": [
+   "foto/f_f9371ea57d.jpg",
    "foto/f_9018217f88.jpg",
-   "foto/f_d6c50c1e0c.jpg",
    "foto/f_44b3ab6900.jpg"
   ],
   "voci": [
    {
+    "nome": "Wagyu Filet",
+    "foto": "foto/f_f9371ea57d.jpg",
+    "fino": "2026-12-13T06:00:00Z"
+   },
+   {
     "nome": "Tagliata",
     "foto": "foto/f_9018217f88.jpg",
-    "fino": "2026-12-10T05:00:00Z"
+    "fino": "2026-12-13T06:00:00Z"
    },
    {
-    "nome": "Ravioli di zucca",
-    "foto": "foto/f_d6c50c1e0c.jpg",
-    "fino": "2026-12-10T05:00:00Z"
-   },
-   {
-    "nome": "Risotto al Merlot con Short Rib",
+    "nome": "Risotto al Merlot",
     "foto": "foto/f_44b3ab6900.jpg",
-    "fino": "2026-12-10T05:00:00Z"
+    "fino": "2026-12-13T06:00:00Z"
    }
   ]
  },
