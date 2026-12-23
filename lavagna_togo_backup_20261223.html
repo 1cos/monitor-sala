@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="30">
+<title>Lavagna To-Go</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { background:#101014; color:#f5f1e8; font-family:-apple-system, "Helvetica Neue", Arial, sans-serif; height:100vh; overflow:hidden; padding:2.2vh 2.6vw; }
+  header { display:flex; align-items:baseline; justify-content:space-between; border-bottom:3px solid #c9a227; padding-bottom:1.2vh; margin-bottom:1.6vh; }
+  h1 { font-size:3.6vh; letter-spacing:.3em; font-weight:800; color:#f5f1e8; }
+  h1 span { color:#c9a227; }
+  .clock { font-size:2.4vh; color:#b9b3a4; letter-spacing:.1em; }
+  .day { font-size:2.4vh; font-weight:800; letter-spacing:.22em; color:#c9a227; margin:1.8vh 0 .8vh; text-transform:uppercase; }
+  .order { background:#1a1a21; border:1px solid #2c2c36; border-left:.7vh solid #c9a227; border-radius:1.2vh; padding:1.4vh 1.6vw; margin-bottom:1.2vh; }
+  .order.next { border-left-color:#e2574c; background:#221a1a; }
+  .meta { display:flex; align-items:baseline; gap:1.2vw; margin-bottom:.5vh; }
+  .time { font-size:3.4vh; font-weight:900; color:#ffffff; }
+  .name { font-size:2.4vh; text-transform:uppercase; letter-spacing:.08em; color:#e8e2d2; }
+  .badge { font-size:1.7vh; font-weight:800; letter-spacing:.12em; padding:.3vh 1vh; border-radius:2vh; border:2px solid #7fb2e5; color:#7fb2e5; text-transform:uppercase; }
+  .badge.warm { border-color:#e59a4c; color:#e59a4c; }
+  .nexttag { font-size:1.7vh; font-weight:800; letter-spacing:.12em; padding:.3vh 1vh; border-radius:2vh; background:#e2574c; color:#fff; text-transform:uppercase; }
+  .dishes { font-size:5vh; font-weight:900; line-height:1.1; text-transform:uppercase; color:#ffffff; }
+  .tiny { font-size:1.7vh; color:#8f8a7c; margin-top:.4vh; }
+</style>
+</head>
+<body>
+<header>
+  <h1>LAVAGNA <span>TO-GO</span></h1>
+  <div class="clock">ZENO'S ON THE SQUARE</div>
+</header>
+
+<div class="day">Saturday 19</div>
+<div class="order next">
+  <div class="meta"><span class="time">11:00–12:00</span><span class="name">Sabrina</span><span class="badge">Raw · Frozen</span><span class="nexttag">Next pickup</span></div>
+  <div class="dishes">2 Lasagna trays</div>
+</div>
+
+<div class="day">Monday 21</div>
+<div class="order">
+  <div class="meta"><span class="time">16:30</span><span class="name">Amanda Brown</span></div>
+  <div class="dishes">1 Tiramisu cake</div>
+  <div class="tiny">not paid · 16 people · (817) 637-9251</div>
+</div>
+<div class="order">
+  <div class="meta"><span class="name">Nome da sapere</span></div>
+  <div class="dishes">1 Lasagna</div>
+</div>
+
+<div class="day">Wednesday 23</div>
+<div class="order">
+  <div class="meta"><span class="time">10:00</span><span class="name">Sam</span><span class="badge warm">Warm</span></div>
+  <div class="dishes">8 Lasagna · 8 Chicken Alfredo · 4 Focacce sliced</div>
+</div>
+<div class="order">
+  <div class="meta"><span class="time">Morning</span><span class="name">Christian / Missy</span></div>
+  <div class="dishes">2 Nutella cheesecake</div>
+</div>
+
+</body>
+</html>
