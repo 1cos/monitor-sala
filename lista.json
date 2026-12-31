@@ -1,5 +1,5 @@
 {
-  "versione": 44,
+  "versione": 45,
   "piatti": [
     "foto/c_3b8efc3edc.jpg",
     "foto/c_ed75e3e905.jpg",
@@ -416,5 +416,29 @@
     "foto": "foto/festa_449cd2a736.jpg",
     "ogni": 4,
     "fino": "2026-12-10T05:00:00Z"
+  },
+  "ragazzi": {
+    "foto": [
+      "foto/g_bae37f54a4.jpg",
+      "foto/g_272ca70769.jpg",
+      "foto/g_0baefdc5ae.jpg",
+      "foto/g_8ff0a5fc30.jpg",
+      "foto/g_8725c8679f.jpg",
+      "foto/g_dfa2a26664.jpg",
+      "foto/g_abd02d6443.jpg",
+      "foto/g_8fb68f95a7.jpg",
+      "foto/g_ddb24ad7b5.jpg",
+      "foto/g_fd57f94d23.jpg",
+      "foto/g_e209cb4586.jpg",
+      "foto/g_9fd220a7a3.jpg",
+      "foto/g_849fc8e9df.jpg",
+      "foto/g_751d08fe4d.jpg",
+      "foto/g_b0be06048a.jpg",
+      "foto/g_ec9fd81938.jpg",
+      "foto/g_f062b6aa06.jpg",
+      "foto/g_62958520aa.jpg",
+      "foto/g_54b85e3e49.jpg"
+    ],
+    "fino": "2027-01-01T06:00:00Z"
   }
 }
